@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="lightbox.css">
+</head>
+<body>
+    <header class="sus">
+        <a href="index.html"><img src="./imagini/superliga.png" class="logo" width="40%" height="40%"></a>
+        <img src="./imagini/superligascirs.png" class="scris" width="15%" height="15%">
+        <nav>
+            <ul class="nav_links">
+                <li><a href="clasament.html">Clasament Real-Time</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="campioane.html">Campioane</a></li>
+                <li><a href="istorie.html">Istorie</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="anSezon">2022-2023</div>
+    <div class="photoContainer">
+        <div class="galerie">
+            <!--
+            <a href="./galerie/" data-lightbox="models" data-title="">
+                <img src="./galerie/">
+            </a>
+            -->
+            <a href="./galerie/rapidsteaua.jpg" data-lightbox="models" data-title="Galeria Rapidului la prima editie a Superligii (Rapid vs FCSB - 24 iulie 2022)">
+                <img src="./galerie/rapidsteaua.jpg">
+            </a>
+            <a href="./galerie/petrolulsepsi.jpg" data-lightbox="models" data-title="Stadionul Ilie Oana, Ploiesti (Petrolul vs Sepsi OSK - 31 iulie 2022)">
+                <img src="./galerie/petrolulsepsi.jpg">
+            </a>
+            <a href="./galerie/uclujgalerie.jpg" data-lightbox="models" data-title="Suporterii U Cluj la un meci cu Sepsi OSK (U Cluj vs Sepsi OSK - 22 august 2022)">
+                <img src="./galerie/uclujgalerie.jpg">
+            </a>
+            <a href="./galerie/compagnocordea.jpg" data-lightbox="models" data-title="Andrea Compagno si Andrei Cordea dupa o victorie cu 2-1 (FCSB vs UTA Arad - 16 octombrie 2022)">
+                <img src="./galerie/compagnocordea.jpg">
+            </a>
+            <a href="./galerie/muhargol.jpg" data-lightbox="models" data-title="Karlo Muhar sarbatorind un gol (CFR Cluj vs Sepsi OSK - 17 octombrie 2022)">
+                <img src="./galerie/muhargol.jpg">
+            </a>
+            <a href="./galerie/sepcilerosii.jpg" data-lightbox="models" data-title="Sepcile Rosii, galeria U Cluj, la un derby cu CFR (U Cluj vs CFR Cluj - 23 octombrie 2022)">
+                <img src="./galerie/sepcilerosii.jpg">
+            </a>
+            <a href="./galerie/nordsteaua.jpg" data-lightbox="models" data-title="Peluza Nord Steaua la derby-ul cu Rapid incheiat cu scorul de 3-1 (FCSB vs Rapid - 6 noiembrie 2022)">
+                <img src="./galerie/nordsteaua.jpg">
+            </a>
+            <a href="./galerie/stadionsibiu.jpg" data-lightbox="models" data-title="Stadionul Municipal din Sibiu (Hermannstadt vs Farul Constanta - 10 decembrie 2022)">
+                <img src="./galerie/stadionsibiu.jpg">
+            </a>
+            <a href="./galerie/galeriesibiu.jpg" data-lightbox="models" data-title="Galeria AFC Hermannstadt la meciul impotriva Farului (Hermannstadt vs Farul Constanta - 10 decembrie 2022)">
+                <img src="./galerie/galeriesibiu.jpg">
+            </a>
+            <a href="./galerie/petrolulgalerie.jpg" data-lightbox="models" data-title="Galeria Petrolului la 'Primvs Derby' impotriva Rapid (Rapid vs Petrolul - 14 decembrie 2022)">
+                <img src="./galerie/petrolulgalerie.jpg">
+            </a>
+            <a href="./galerie/hagi.jpg" data-lightbox="models" data-title="Gheorghe Hagi sarbatorind dupa o victorie in deplasare cu FCSB, 2-3 (FCSB vs Farul Constanta - 29 ianuarie 2023)">
+                <img src="./galerie/hagi.jpg">
+            </a>
+            <a href="./galerie/coman.jpg" data-lightbox="models" data-title="Florinel Coman inaintea partidei cu CSU Craiova (FCSB vs CSU Craiova - 19 februarie 2023)">
+                <img src="./galerie/coman.jpg">
+            </a>
+            <a href="./galerie/fcsbpetrolul.jpg" data-lightbox="models" data-title="FCSB sarbatorind un gol impotriva Petrolului Ploiesti (FCSB vs Petrolul Ploiesti - 2 martie 2023)">
+                <img src="./galerie/fcsbpetrolul.jpg">
+            </a>
+            <a href="./galerie/sepcileingruia.jpg" data-lightbox="models" data-title="Peluza Sepcile Rosii intr-o deplasare la Gruia (CFR Cluj vs U Cluj - 13 martie 2023)">
+                <img src="./galerie/sepcileingruia.jpg">
+            </a>
+            <a href="./galerie/deplasarenord.jpg" data-lightbox="models" data-title="Peluza Nord Steaua intr-o deplasare la Gruia (CFR Cluj vs FCSB - 9 aprilie 2023)">
+                <img src="./galerie/deplasarenord.jpg">
+            </a>
+            <a href="./galerie/rapidnord.jpg" data-lightbox="models" data-title="Nord Rapid intr-un derby castigat cu FCSB (Rapid vs FCSB - 23 aprilie 2023)">
+                <img src="./galerie/rapidnord.jpg">
+            </a>
+            <a href="./galerie/craiovacsu.jpg" data-lightbox="models" data-title="Peluza Nord Craiova cu o coregrafie inaintea partidei cu FCSB (CSU Craiova vs FCSB - 30 aprilie 2023)">
+                <img src="./galerie/craiovacsu.jpg">
+            </a>
+            <a href="./galerie/nordsteauacfrcluj.jpg" data-lightbox="models" data-title="Peluza Nord dupa victoria la limita impotriva CFR Cluj (FCSB vs CFR Cluj - 14 mai 2023)">
+                <img src="./galerie/nordsteauacfrcluj.jpg">
+            </a>
+            <a href="./galerie/farulsarbatoare.jpg" data-lightbox="models" data-title="Farul Constanta sarbatorind primul titlu din istorie dupa revenirea senzationala de la 2-0 (3-2 scor final) impotriva contracanditatei FCSB (Farul Constanta vs FCSB - 21 mai 2023)">
+                <img src="./galerie/farulsarbatoare.jpg">
+            </a>
+            <a href="./galerie/fanifarul.jpg" data-lightbox="models" data-title="Fanii Farului sarbatorind titlul (22 mai 2023)">
+                <img src="./galerie/fanifarul.jpg">
+            </a>
+        </div>
+    </div>
+    <div class="anSezon">2023-2024</div>
+    <div class="photoContainer">
+        <div class="galerie">
+            <!--
+            <a href="./galerie/" data-lightbox="models" data-title="">
+                <img src="./galerie/">
+            </a>
+            -->
+            <a href="./galerie/pch.jpg" data-lightbox="models" data-title="Galeria dinamovista la primul meci dupa revenirea in primul esalon (Dinamo Bucuresti vs CSU Craiova - 17 iulie 2023)">
+                <img src="./galerie/pch.jpg">
+            </a>
+            <a href="./galerie/comandinamo.jpg" data-lightbox="models" data-title="Florinel Coman sarbatorind un gol marcat in derby-ul cu Dinamo (FCSB vs Dinamo Bucuresti - 22 iulie 2023)">
+                <img src="./galerie/comandinamo.jpg">
+            </a>
+            <a href="./galerie/rapidfani.jpg" data-lightbox="models" data-title="Fanii Rapidului sarbatorind alaturi de jucatori dupa victoria de la Medias contra U Cluj (U Cluj vs Rapid - 23 iulie 2023)">
+                <img src="./galerie/rapidfani.jpg">
+            </a>
+            <a href="./galerie/nordghencea.jpg" data-lightbox="models" data-title="Coregrafia Peluzei Nord Steaua dupa revenirea in templul fotbalului romanesc, Ghencea (FCSB vs CFR Cluj - 6 august 2023)">
+                <img src="./galerie/nordghencea.jpg">
+            </a>
+            <a href="./galerie/uclujfani.jpg" data-lightbox="models" data-title="Fanii U Cluj intr-un derby cu CFR Cluj (U Cluj vs CFR Cluj - 23 august 2023)">
+                <img src="./galerie/uclujfani.jpg">
+            </a>
+            <a href="./galerie/dawa.jpg" data-lightbox="models" data-title="Joyskim Dawa (FCSB) sarbatorind o noua victorie in Ghencea (FCSB vs CSU Craiova - 2 septembrie 2023)">
+                <img src="./galerie/dawa.jpg">
+            </a>
+            <a href="./galerie/rrahmani.jpg" data-lightbox="models" data-title="Albion Rrahmani (Rapid) sarbatorind un gol impotriva CFR Cluj (Rapid vs CFR Cluj - 25 septembrie 2023)">
+                <img src="./galerie/rrahmani.jpg">
+            </a>
+            <a href="./galerie/sapunaru.jpg" data-lightbox="models" data-title="Cristian Sapunaru (Rapid) dupa o noua victorie rapidsita impotriva FCSB (FCSB vs Rapid - 5 noiembrie 2023)">
+                <img src="./galerie/sapunaru.jpg">
+            </a>
+            <a href="./galerie/comanfreekick.jpg" data-lightbox="models" data-title="Florinel Coman (FCSB) dupa ce a inscris o lovitura libera contra Dinamo (Dinamo Bucuresti vs FCSB - 26 noiembrie 2023)">
+                <img src="./galerie/comanfreekick.jpg">
+            </a>
+            <a href="./galerie/braun.jpg" data-lightbox="models" data-title="Christopher Braun (Rapid) in timpul meciului cu FCSB (Rapid Bucuresti vs FCSB - 9 martie 2024)">
+                <img src="./galerie/braun.jpg">
+            </a>
+            <a href="./galerie/arenanationala.jpg" data-lightbox="models" data-title="Apus pe Arena Nationala (FCSB vs CSU Craiova - 7 aprilie 2024)">
+                <img src="./galerie/arenanationala.jpg">
+            </a>
+            <a href="./galerie/tribuna2cluj.jpg" data-lightbox="models" data-title="Intreaga tribuna scandand 'Campionii' dupa victoria de la Cluj ce o facea pe FCSB 99% campioana (CFR Cluj vs FCSB - 15 aprilie 2024)">
+                <img src="./galerie/tribuna2cluj.jpg">
+            </a>
+            <a href="./galerie/olarucampion.jpg" data-lightbox="models" data-title="Darius Olaru (FCSB) ridicat pe brate dupa victoria impotriva Farului (2-1) care a facut-o campioana matematic pe FCSB dupa 9 ani (FCSB vs Farul Constanta - 27 aprilie 2024)">
+                <img src="./galerie/olarucampion.jpg">
+            </a>
+            <a href="./galerie/dinamo.jpg" data-lightbox="models" data-title="Dinamo Bucuresti inaintea derby-ului fratesc cu U Cluj (U Cluj vs Dinamo Bucuresti - 4 mai 2024)">
+                <img src="./galerie/dinamo.jpg">
+            </a>
+        </div>
+    </div>
+    <button onclick="topFunction()" id="myBtn" title="Go to top"><img src="./imagini/chevrons-up-solid-240.png" width="30px"></button>
+    <footer>
+        <b>Proiect realizat de Vieru-Potecu Cezar-Mihai</b>
+        <br>
+        © Superliga : Toate drepturile rezervate
+    </footer>
+    <script src="script.js"></script>
+    <script src="lightbox-plus-jquery.js"></script>
+</body>
+</html>

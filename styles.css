@@ -1,0 +1,1234 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Roboto:wght@900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rowdies:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Protest+Strike&family=Rowdies:wght@700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #2D2D2D;
+    animation: transitionIn 0.5s;
+    overflow-x: hidden;
+}
+
+@keyframes transitionIn{
+    from{
+        opacity: 0;
+        transform: rotateX(-10deg);
+    }
+    to{
+        opacity: 1;
+        transform: rotateX(0);
+    }
+}
+
+li, a, button{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+
+.sus{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+    background-color: #F40000;
+}
+
+.logo{
+    transition: 0.4s;
+}
+
+.logo:hover{
+    cursor: pointer;
+    transform: scale(115%);
+    transition: 0.4s;
+}
+
+.nav_links{
+    list-style: none;
+    transition: 0.3s;
+}
+
+.nav_links li{
+    display: inline-block;
+    padding: 0px 20px;
+}
+
+.nav_links li a{
+    transition: all 0.3s ease 0s;
+}
+
+.nav_links li a:hover{
+    color: #2D2D2D;
+}
+
+#harta{
+    margin-left: 450px;
+    margin-top: -500px;
+}
+
+.arrow{
+    width: 350px;
+    height: auto;
+    transition: all 0.3s ease;
+    margin-top: 100px;
+    margin-left: 80px;
+}
+
+.arrow:hover{
+    width: 400px;
+}
+
+footer{
+    background: #F40000;
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    padding: 50px;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.subpag{
+    position: absolute;
+    bottom: 0;
+}
+
+.titlupag{
+    color:#F40000;
+    font-family: 'Protest Strike', sans-serif;
+    padding: 30px 10px;
+    font-size: 80px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 5px;
+    font-style: italic;
+}
+
+#harta{
+    filter: drop-shadow(0px 0px 10px rgba(0,0,0,0.6));
+}
+
+.container{
+    margin: 220px 150px 200px 150px;
+}
+
+#casute{
+    background-color: #F40000;
+    border-radius: 10px;
+    border: 5px;
+    border-color: #fff;
+    padding: 100px;
+    margin-right: 40px;
+    margin-left: 40px;
+    display: inline;
+}
+
+.fcsb{
+    background-image: url(./imagini/fcsb.png);
+    background-size: 90%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.dinamo{
+    background-image: url(./imagini/dinamo.png);
+    background-size: 75%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.rapid{
+    background-image: url(./imagini/rapid.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.voluntari{
+    background-image: url(./imagini/voluntari.png);
+    background-size: 90%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.petrolul{
+    background-image: url(./imagini/petrolul.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.csucraiova{
+    background-image: url(./imagini/csucraiova.png);
+    background-size: 85%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.fcucraiova{
+    background-image: url(./imagini/fcucraiova.png);
+    background-size: 85%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.sepsi{
+    background-image: url(./imagini/sepsi.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.hermannstadt{
+    background-image: url(./imagini/hermannstadt.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.farul{
+    background-image: url(./imagini/farul.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.cfrcluj{
+    background-image: url(./imagini/cfr\ cluj.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.ucluj{
+    background-image: url(./imagini/ucluj.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.uta{
+    background-image: url(./imagini/utaarad.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.otelul{
+    background-image: url(./imagini/otelul.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.poliiasi{
+    background-image: url(./imagini/poliiasi.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.fcbotosani{
+    background-image: url(./imagini/botosani.png);
+    background-size: 65%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.fcsb:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.dinamo:hover{
+    background-size: 80%;
+    transition: 0.4s;
+}
+
+.rapid:hover{
+    background-size: 105%;
+    transition: 0.4s;
+}
+
+.voluntari:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.petrolul:hover{
+    background-size: 90%;
+    transition: 0.4s;
+}
+
+.csucraiova:hover{
+    background-size: 100%;
+    transition: 0.4s;
+}
+
+.fcucraiova:hover{
+    background-size: 100%;
+    transition: 0.4s;
+}
+
+.sepsi:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.hermannstadt:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.farul:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.cfrcluj:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.ucluj:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.uta:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.otelul:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.poliiasi:hover{
+    background-size: 95%;
+    transition: 0.4s;
+}
+
+.fcbotosani:hover{
+    background-size: 80%;
+    transition: 0.4s;
+}
+
+.s0{
+    background-color: #F40000;
+    height: 60px;
+    width: 100%;
+    color: white;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 800;
+    text-align: center;
+    font-style: italic;
+    padding-top: 10px;
+    font-size: 30px;
+}
+
+.s1{
+    background-color: #2D2D2D;
+    height: 60px;
+    width: 100%;
+    color: white;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 800;
+    text-align: center;
+    font-style: italic;
+    padding-top: 10px;
+    font-size: 30px;
+}
+
+.acordeon{
+    width: 100%;
+}
+
+.acordeon li{
+    list-style: none;
+    width: 100%;
+}
+
+.acordeon li label{
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    font-size: 22px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+label::before{
+    content: url(./imagini/bx-chevron-right-circle.png);
+    transition: 0.5s;
+    margin-right: 10px;
+    margin-top: 6px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+input[type="checkbox"]{
+    display: none;
+}
+
+.acordeon .content{
+    color:#fff;
+    text-shadow: 2px 4px 20px #2D2D2D;
+    line-height: 26px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s, padding 0.3s;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#contentjucatori{
+    display: flex; /* sau display: grid; */
+    flex-wrap: wrap; /* sau grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); */
+    justify-content: center; /* sau align-items: center; pentru align pe axa Y */
+    background-color: #F40000;
+}
+.acordeon input[type="checkbox"]:checked + label + .content{
+    max-height: max-content;
+    padding: 10px 15px;
+}
+
+.acordeon input[type="checkbox"]:checked + label::before{
+    content: url(./imagini/bx-chevron-right-circle.png);
+    transform: rotate(90deg);
+    margin-top: 2px;
+    transition: 0.5s;
+}
+
+.acordeon input[type="checkbox"]:not(:checked) + label + .content{
+    max-height: 0;
+    padding: 0 10px;
+}
+
+.odd{
+    background-color: #F40000;
+}
+
+.heading{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#patratejuc{
+    background-color: #2D2D2D;
+    margin-right: 3px;
+    margin-bottom: 3px;
+    display: block;
+    overflow: hidden;
+    width: 230px;
+    height: 200px;
+}
+
+.numejucator{
+    color: #000;
+    background-color: #fff;
+    width: 100%;
+    height: 25px;
+    margin: -90px 0 0px 0;
+    position: relative;
+}
+
+.numarjucator{
+    color: #ff0000;
+    font-size: 70px;
+    font-weight: 900;
+    text-align: left;
+    margin: -135px 0 0px 10px;
+}
+
+.pozitiejucator{
+    color: #ff0000;
+    text-align: left;
+    margin: 15px 0 0 10px;
+    font-weight: 500;
+}
+
+.pozajucator{
+    width: 80%;
+    height: 110%;
+    margin: 10px 0 0 70px;
+}
+
+.bigtrophycase{
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+
+.trophycase{
+    width: 150px;
+    height: 180px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.trofeu{
+    width: 150px;
+    height: 155px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.nrtrofee{
+    width: 150px;
+    height: 40px;
+    color: #ff0000;
+    font-family: 'Rowdies', sans-serif;
+    font-weight: 800;
+    text-align: center;
+    font-size: 40px;
+    margin-top: -40px;
+}
+
+.titlutrofeu{
+    width: 150px;
+    height: 25px;
+    border-radius: 0 0 5px 5px;
+    color: #ff0000;
+    background-color: #fff;
+    font-size: 12px;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+}
+
+.clasament{
+    height: auto;
+    width: 90%;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    margin: 10px 5% 100px 5%;
+}
+
+.antet{
+    height: 30px;
+    background-color: #fff;    
+    font-size: 14px;
+    font-weight: 200;
+    font-family: 'Rowdies', sans-serif;
+}
+
+.biglegenda{
+    margin-left: 600px;
+}
+
+.legenda{
+    margin: 5px 75px 5px 75px;
+    display: inline-block;
+    text-align: center;
+}
+
+.locechipa{
+    background-color: #F40000;
+    height: 40px;
+    display: flex;
+    color: #fff;
+    font-size: 25px;
+    font-family: 'Montserrat', sans-serif;
+    transition: 0.5s;
+}
+
+.locechipa:hover{
+    background-color: #2D2D2D;
+    color: #ff0000;
+    transition: 0.5s;
+    .forma{
+        color: #fff;
+    }
+}
+
+.pozitieclasament{
+    border: 0px solid #fff;
+    width: 25px;
+    height: 30px;
+    text-align: right;
+    margin: 5px 25px 5px 5px;
+}
+
+.logoclasament1{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/fcsb.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament2{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/rapid.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament3{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/cfr\ cluj.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament4{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/csucraiova.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament5{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/farul.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament6{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/sepsi.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament7{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/ucluj.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament8{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/utaarad.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament9{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/hermannstadt.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament10{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/petrolul.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament11{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/otelul.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament12{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/poliiasi.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament13{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/fcucraiova.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament14{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/dinamo.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament15{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/voluntari.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoclasament16{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/botosani.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoplayoff1{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/fcsb.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoplayoff2{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/cfr\ cluj.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayoff3{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/csucraiova.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayoff4{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/farul.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayoff5{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/sepsi.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayoff6{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/rapid.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logoplayout1{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/utaarad.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayout2{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/otelul.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayout3{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/hermannstadt.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayout4{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/ucluj.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayout5{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/petrolul.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayout6{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/botosani.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayout7{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/voluntari.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayout8{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/dinamo.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayout9{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/fcucraiova.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logoplayout10{
+    border: 0px solid #fff;
+    width: 30px;
+    height: 30px;
+    margin: 5px 25px 5px 0px;
+    background-image: url('./imagini/poliiasi.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.numeechipa{
+    border: 0px solid #fff;
+    width: 500px;
+    height: 30px;
+    margin: 5px 57px 5px 0px;
+    text-align: left;
+}
+
+.meciurijucate{
+    border: 0px solid #fff;
+    width: 45px;
+    height: 30px;
+    margin: 5px 15px 5px 0px;
+    text-align: center;
+}
+
+.forma{
+    border: 0px solid #fff;
+    width: 180px;
+    height: 30px;
+    margin: 5px 20px 5px 60px;
+    text-align: center;
+}
+
+#litereforma{
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    border: 1px solid #fff;
+    border-radius: 100%;
+    display: inline-block;
+}
+
+.victorie{
+    background-color: #009c49;
+}
+
+.egal{
+    background-color: #e6d000;
+}
+
+.infrangere{
+    background-color: #ff0000;
+}
+
+.intrebare{
+    background-color: rgb(67, 67, 67);
+}
+
+.diferentagoluri{
+    border: 0px solid #fff;
+    width: 65px;
+    height: 30px;
+    margin: 5px 12px 5px 53px;
+    text-align: center;
+}
+
+.puncteclasament{
+    border: 0px solid #fff;
+    width: 45px;
+    height: 30px;
+    margin: 5px 20px 5px 108px;
+    text-align: center;
+}
+
+.istobox{
+    height: auto;
+    width: 100%;
+    display: block;
+}
+
+.istobox h1{
+    font-family: 'Rowdies';
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.istobox p{
+    font-family: 'Montserrat';
+    color: #fff;
+    font-size: 16px;
+}
+
+.oddisto{
+    width: 100%;
+    height: 300px;
+    background-color: #2D2D2D;
+}
+
+.oddpoza{
+    width: 550px;
+    height: 270px;
+    border: 0px solid #fff;
+    border-radius: 5px;
+    margin: 15px 0 15px 20px;
+    position: absolute;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: 0px 0px 20px black;
+}
+
+.oddtextbox{
+    width: 900px;
+    height: 270px;
+    border: 0px solid white;
+    margin: 15px 20px 15px 600px;
+    position: absolute;
+    text-align: left;
+    color: #fff;
+}
+
+.evenisto{
+    width: 100%;
+    height: 300px;
+    background-color: #F40000;
+}
+
+.evenpoza{
+    width: 550px;
+    height: 270px;
+    border: 0px solid white;
+    border-radius: 5px;
+    margin: 15px 20px 15px 950px;
+    position: absolute;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: 0px 0px 20px black;
+}
+
+.eventextbox{
+    width: 900px;
+    height: 270px;
+    border: 0px solid white;
+    margin: 15px 800px 15px 20px;
+    position: absolute;
+    text-align: left;
+    color: #fff;
+}
+
+#istopoza1{
+    background-image: url(./imagini/superligabg.jpg);
+}
+
+#istopoza2{
+    background-image: url(./imagini/Olympia_FC_Bucuresti_in_1909.jpg);
+    background-position: top;
+}
+
+#istopoza3{
+    background-image: url(./imagini/1922_chinezul_-_victoria.jpg);
+}
+
+#istopoza4{
+    background-image: url(./imagini/1986cce.jpg);
+}
+
+#istopoza5{
+    background-image: url(./imagini/2001.jpg);
+    background-size: 130%;
+}
+
+#istopoza6{
+    background-image: url(./imagini/cfrcamp.jpg);
+}
+
+#istopoza7{
+    background-image: url(./imagini/farulcamp.jpg);
+}
+
+#myBtn{
+    display: none; 
+    position: fixed; 
+    bottom: 20px; 
+    right: 30px; 
+    z-index: 99; 
+    border: none; 
+    outline: none; 
+    background-color: #fff;
+    cursor: pointer; 
+    padding: 15px; 
+    border-radius: 100%;
+    transition: 0.5s;
+}
+  
+#myBtn:hover{
+    background-color: #2D2D2D;
+    border: 1px solid #ff0000;
+    transition: 0.5s;
+}
+
+.timeline{
+    margin: 50px 0 50px 0;
+}
+
+.timelinebox{
+    height: 200px;
+    width: 100%;
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.normalSize{
+    height: 200px;
+    width: 250px;
+    position: absolute;
+    margin: 0 625px 0 625px;
+    z-index: 2;
+    background-color: #F40000;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.myBox{
+    transition: width 0.5s height 0.5s;
+    border-radius: 5px;
+}
+
+.myBox p{
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    text-align: center;
+    position: absolute;
+    width: 100%;
+    margin-top: 140px;
+}
+
+.myBox h1{
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 100px;
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    margin-top: 10px;
+}
+
+.expandedSize{
+    height: 200px;
+    width: 1100px;
+    margin: 0 200px 0 200px;
+}
+
+#timelineTeam{
+    width: 200px;
+    height: 175px;
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin: 12.5px 0 12.5px 100px;
+}
+
+.myBox :nth-child(4){
+    font-size: 100px;
+    text-shadow: 0 0 6px #000;
+    font-family: 'Protest Strike', sans-serif;
+    position: absolute;
+    margin: 75px 0 0 -300px;
+}
+
+.myBox :nth-child(5){
+    color: #fff;
+    width: 375px;
+    font-size: 13px;
+    font-family: 'Montserrat', sans-serif;
+    position: absolute;
+    text-align: left;
+    margin: 40px 0 40px 700px;
+}
+
+.invisible{
+    opacity: 0%;
+    transition: 0.5s;
+}
+
+.visible{
+    opacity: 100%;
+    transition: 1s;
+}
+
+.photoContainer{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 8%;
+}
+
+.galerie{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-gap: 30px;
+}
+
+.galerie img{
+    width: 100%;
+    height: 100%;
+}
+
+.anSezon{
+    width: 80%;
+    margin: 50px 0 0 120px;
+    height: 50px;
+    font-size: 50px;
+    font-family: 'Rowdies', sans-serif;
+    font-weight: 800;
+    color: #fff;    
+}
